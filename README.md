@@ -130,7 +130,7 @@ Die lokalen Browserdaten (inkl. noch nicht synchronisierter Änderungen und Them
 ├── scripts/backup.sh  Online-Backup der Datenbank
 ├── tests/             Unit- und HTTP-Tests
 ├── docs/CODE.md       Technische Dokumentation
-└── LICENSE            Public Domain (Unlicense)
+└── LICENSE            MIT-Lizenz
 ```
 
 ## Lokal entwickeln
@@ -148,4 +148,4 @@ Idee, Konzept und Funktionsumfang stammen von mir, ebenso der Rahmen: eigener Se
 
 ## Lizenz
 
-Public Domain – frei verwendbar, veränderbar und weitergebbar, auch kommerziell, ohne Bedingungen. Details in [LICENSE](LICENSE) ([The Unlicense](https://unlicense.org)).
+[MIT](LICENSE).
