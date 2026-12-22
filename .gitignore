@@ -1,0 +1,14 @@
+.env
+.DS_Store
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+backups/
+/data/
+*.db
+*.db-*
+*.pem
+secret.key
+node_modules/

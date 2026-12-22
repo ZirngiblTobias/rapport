@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5aa2ff"/>
+      <stop offset="1" stop-color="#1d2f8a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.25" cy="0.15" r="0.85">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe391"/>
+      <stop offset="1" stop-color="#eea223"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e3edff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="224" fill="url(#glow)"/>
+
+  <!-- Hintere Sprechblase -->
+  <path d="M556 214 H762 A92 92 0 0 1 854 306 V418 A92 92 0 0 1 762 510 H748 L790 584 L668 510 H556 A92 92 0 0 1 464 418 V306 A92 92 0 0 1 556 214 Z" fill="#0e1f63" opacity="0.25" transform="translate(0 14)"/>
+  <path d="M556 214 H762 A92 92 0 0 1 854 306 V418 A92 92 0 0 1 762 510 H748 L790 584 L668 510 H556 A92 92 0 0 1 464 418 V306 A92 92 0 0 1 556 214 Z" fill="#bcd3ff"/>
+  <g fill="#3f6fd6">
+    <circle cx="590" cy="362" r="26"/><circle cx="660" cy="362" r="26"/><circle cx="730" cy="362" r="26"/>
+  </g>
+
+  <!-- Schatten unter der vorderen Blase -->
+  <ellipse cx="452" cy="842" rx="270" ry="28" fill="#0a1650" opacity="0.38"/>
+
+  <!-- Vordere Sprechblase mit Person -->
+  <path d="M302 382 H602 A118 118 0 0 1 720 500 V650 A118 118 0 0 1 602 768 H382 L250 836 L282 752 A118 118 0 0 1 184 650 V500 A118 118 0 0 1 302 382 Z" fill="#0e1f63" opacity="0.22" transform="translate(0 14)"/>
+  <path d="M302 382 H602 A118 118 0 0 1 720 500 V650 A118 118 0 0 1 602 768 H382 L250 836 L282 752 A118 118 0 0 1 184 650 V500 A118 118 0 0 1 302 382 Z" fill="url(#paper)"/>
+  <circle cx="452" cy="530" r="66" fill="#4a7de6"/>
+  <path d="M322 712 C330 640 386 608 452 608 C518 608 574 640 582 712 Z" fill="#4a7de6"/>
+  <circle cx="708" cy="732" r="96" fill="#a96a0b" opacity="0.28"/>
+  <circle cx="708" cy="724" r="96" fill="url(#gold)"/>
+  <circle cx="708" cy="724" r="76" fill="none" stroke="#fff4c9" stroke-width="8" opacity="0.75"/>
+  <path d="M708 772 C638 728 650 670 686 674 C700 676 708 688 708 698 C708 688 716 676 730 674 C766 670 778 728 708 772 Z" fill="#b8740c"/>
+</svg>
